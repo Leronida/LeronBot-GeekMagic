@@ -1,4 +1,4 @@
-# LeronBot GeekMagic · Leron Studio 3.1.0
+# LeronBot GeekMagic · 3.1.0
 
 A Windows desktop companion for the GeekMagic SmallTV-Ultra. Reactions are computed locally using foreground app signals, time of day and optional activity history. English instructions follow below.
 
@@ -6,11 +6,13 @@ A Windows desktop companion for the GeekMagic SmallTV-Ultra. Reactions are compu
 
 Estrai il pacchetto sorgenti per trovare le cartelle e gli strumenti citati sotto. / Extract the source archive for the folders and tools referenced below.
 
-![Leron Studio](dashboard3.png)
+![LeronBot](dashboard3.png)
 
 ## Italiano
 
-1. Su Windows x64 con .NET Framework 4.8, estrai lo ZIP dell'app e avvia LeronStudio3.exe. Chiudi prima le versioni precedenti. La X riduce a icona. Per terminare usa Esci.
+**Come trovare l'IP del GeekMagic** — Scollega e ricollega il cavo di alimentazione del GeekMagic. Durante l'avvio leggi sul display il suo indirizzo IP. Per collegare LeronBot, inserisci questo IP in **Mente e plugin**, salva e attiva **Invia a GeekMagic**.
+
+1. Su Windows x64 con .NET Framework 4.8, estrai lo ZIP dell'app e avvia LeronBot.exe. Chiudi prima le versioni precedenti. La X riduce a icona. Per terminare usa Esci.
 2. Puoi provare le animazioni sul PC. In **Mente e plugin** inserisci l'IPv4 privato del tuo SmallTV-Ultra, salva e seleziona **Invia a GeekMagic**. L'invio parte disattivato a ogni avvio. Il firmware previsto è Ultra-V9.0.50, 240 × 240. Usa una rete fidata, il protocollo è HTTP locale.
 3. Il programma cambia tema e può sostituire i dieci file da ls260.gif a ls269.gif. Conserva una copia di eventuali immagini con questi nomi. Meteo ripristina la rotazione dei temi 1 e 7. Mostra Leron riattiva l'album. Nessuna modifica al firmware.
 4. **Personalizza Leron** gestisce tre personaggi, colori, velocità e associazioni. **Vita e studio** gestisce ritmo, GPU, FPS, pause, memoria locale e studio. Le letture dipendono da hardware e software disponibili.
@@ -27,11 +29,13 @@ Per Home Assistant abilita il ponte locale e configura un'automazione esterna ch
 
 ### Compilazione
 
-Dalla radice dei sorgenti esegui `.\Build.ps1 -Test` in PowerShell con Windows SDK 10.0.26100.0, .NET Framework 4.8 e una sessione desktop. L'app è in build/LeronStudio3.exe. QA3.exe è solo per i test. Il display è simulato. Prima del rilascio pubblico verifica dispositivo, meteo, audio, FPS, eventi reali delle app e licenze.
+Dalla radice dei sorgenti esegui `.\Build.ps1 -Test` in PowerShell con Windows SDK 10.0.26100.0, .NET Framework 4.8 e una sessione desktop. L'app è in build/LeronBot.exe. QA3.exe è solo per i test. Il display è simulato. Prima del rilascio pubblico verifica dispositivo, meteo, audio, FPS, eventi reali delle app e licenze.
 
 ## English
 
-Extract the app ZIP on Windows x64 with .NET Framework 4.8. Exit older versions and launch LeronStudio3.exe. The UI is Italian. Close minimizes to tray, **Esci** quits. Preview locally first. Open **Mente e plugin**, enter the private IPv4 address, save and check **Invia a GeekMagic** each session. Use a trusted LAN. HTTP requests change the theme and can overwrite ls260.gif through ls269.gif on SmallTV-Ultra firmware Ultra-V9.0.50. Back up these files. **Meteo** restores weather rotation. No firmware flashing.
+**Find your GeekMagic IP address** — Disconnect and reconnect the power cable. Read the IP address on the GeekMagic display during startup. To connect LeronBot, enter that address in **Mente e plugin**, save and enable **Invia a GeekMagic**.
+
+Extract the app ZIP on Windows x64 with .NET Framework 4.8. Exit older versions and launch LeronBot.exe. The UI is Italian. Close minimizes to tray, **Esci** quits. Preview locally first. Open **Mente e plugin**, enter the private IPv4 address, save and check **Invia a GeekMagic** each session. Use a trusted LAN. HTTP requests change the theme and can overwrite ls260.gif through ls269.gif on SmallTV-Ultra firmware Ultra-V9.0.50. Back up these files. **Meteo** restores weather rotation. No firmware flashing.
 
 Choose affectionate, lazy, energetic or professional behavior. Enable automatic reactions, emotions and nonzero liveliness. App rules override ambient actions. App detection is heuristic and uses local window and accessibility signals. Settings and optional activity counters stay in %LOCALAPPDATA%\LeronDesk. Back up this folder before upgrades.
 
@@ -81,4 +85,5 @@ Build and run mock tests with `.\Build.ps1 -Test` from the source root using Win
 - 35 — Luna
 - 36 — Buongiorno
 - 37 — Timer
+
 
