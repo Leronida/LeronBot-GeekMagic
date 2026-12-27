@@ -4,9 +4,15 @@ Windows x64 · GeekMagic SmallTV-Ultra
 
 [Scarica per Windows / Download for Windows](https://github.com/Leronida/LeronBot-GeekMagic/raw/main/LeronBot-3.3.0-Windows.zip) · [Sorgenti / Source](https://github.com/Leronida/LeronBot-GeekMagic/raw/main/LeronBot-3.3.0-source.zip) · [Novità / Release notes](CHANGELOG.md)
 
-![LeronBot – Scuro / Dark](dashboard3.png)
+## Nuova interfaccia / New interface · 3.3.0
 
-[Chiaro / Light](light.png)
+**Tema scuro / Dark mode**
+
+![LeronBot 3.3.0 – Scuro / Dark](LeronBot-3.3.0-dark.png)
+
+**Tema chiaro / Light mode**
+
+![LeronBot 3.3.0 – Chiaro / Light](LeronBot-3.3.0-light.png)
 
 ## 3.3.0 · LeronBot
 
