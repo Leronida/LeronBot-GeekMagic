@@ -1,3 +1,35 @@
+## 3.3.0 · LeronBot
+
+### Italiano
+- Ho ridisegnato la finestra principale con cinque sezioni, colori neutri e interruttori più leggibili. In **Panoramica → Aspetto** puoi scegliere Scuro (predefinito), Chiaro o Sistema. La scelta resta salvata sul PC.
+- **Animazioni** riunisce le reazioni e la personalizzazione. **Plugin** contiene Mente e plugin, dove inserire l’IP del GeekMagic. In **Impostazioni** trovi invio al display, Wi-Fi e diagnosi.
+- Dalla 3.2.2 ho aggiunto la ricerca delle città con catalogo GeoNames facoltativo e il meteo alternativo di MET Norway. In **Meteo** scegli un solo intervallo in minuti o secondi. Ora e temperatura sono più grandi e Leron si affaccia con un cuoricino anche mentre usi il PC.
+
+### English
+- I redesigned the main window with five sections, neutral colors and clearer switches. Choose Dark (default), Light or System under **Panoramica → Aspetto**. The app remembers your choice on this PC.
+- **Animazioni** groups reactions and customization. Enter the GeekMagic IP under **Plugin → Mente e plugin**. Display output, Wi-Fi and diagnostics are under **Impostazioni**.
+- Since 3.2.2 I added an optional GeoNames city catalog and MET Norway weather fallback. Under **Meteo**, set one fixed interval in minutes or seconds. Leron peeks up with a floating heart and larger time and temperature text even while you work.
+
+## 3.2.7
+IT - Ora e temperatura grandi, con Leron che si affaccia e un cuoricino animato.
+EN - Larger time and temperature with Leron peeking up and a floating heart.
+
+## 3.2.6
+IT — Un solo valore per la frequenza in minuti o secondi.
+EN — A single fixed interval in minutes or seconds.
+
+## 3.2.5
+IT — Intervalli fissi o casuali in secondi e minuti.
+EN — Fixed or random intervals in seconds and minutes.
+
+## 3.2.4
+IT — Catalogo GeoNames opzionale, fuso locale e meteo alternativo MET Norway.
+EN — Optional GeoNames catalog, local time zones and MET Norway fallback.
+
+## 3.2.3
+IT — Nuvoletta ogni minuto durante tutte le attività. Se il meteo manca resta visibile l’orario.
+EN — Animated bubble every minute across activities. Clock stays available if weather is offline.
+
 ## Italiano
 
 LeronBot 3.2.2 riunisce gli aggiornamenti successivi alla 3.1.0 per Windows e GeekMagic SmallTV-Ultra. Non serve cambiare firmware.
